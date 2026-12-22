@@ -1,2 +1,13 @@
-# Google App Engine generated folder
-appengine-generated/
+node_modules/
+client/node_modules/
+client/dist/
+apple-messaging-platform/node_modules/
+apple-messaging-platform/.next/
+.env
+.env.local
+data/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
