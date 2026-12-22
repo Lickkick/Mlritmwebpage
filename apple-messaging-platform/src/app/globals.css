@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-[#F5F5F7] text-[#1D1D1F] dark:bg-black dark:text-[#F5F5F7] antialiased transition-colors duration-300;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.apple-card {
+  @apply bg-white dark:bg-[#1C1C1E] rounded-2xl border border-black/[0.06] dark:border-white/[0.08] shadow-apple transition-all duration-300;
+}
+
+.apple-card-hover {
+  @apply apple-card hover:-translate-y-0.5 hover:shadow-appleHover;
+}
+
+.apple-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#0071E3] hover:bg-[#0077ED] text-white font-medium px-5 py-2.5 text-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#0071E3]/40 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.apple-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-black/[0.05] hover:bg-black/[0.09] dark:bg-white/[0.1] dark:hover:bg-white/[0.16] text-[#1D1D1F] dark:text-white font-medium px-5 py-2.5 text-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20;
+}
+
+.apple-input {
+  @apply w-full rounded-xl border border-black/10 dark:border-white/15 bg-white dark:bg-[#2C2C2E] px-3.5 py-2.5 text-sm text-[#1D1D1F] dark:text-white placeholder:text-[#86868B] focus:outline-none focus:ring-2 focus:ring-[#0071E3]/40 focus:border-[#0071E3] transition-all;
+}
